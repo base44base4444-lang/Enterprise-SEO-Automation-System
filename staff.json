@@ -1,0 +1,27 @@
+{
+    "employees": [
+        {
+            "id": "emp_001",
+            "name": "Ahmed Ali",
+            "email": "ahmed@example.com",
+            "stores": [
+                {
+                    "id": "store_001",
+                    "name": "Tech Gadgets Store",
+                    "platform": "Salla",
+                    "api_url": "https://api.salla.dev/store_001",
+                    "api_key": "salla_api_key_123",
+                    "competitors_file": "competitors/store_001_competitors.json"
+                },
+                {
+                    "id": "store_002",
+                    "name": "Fashion Hub",
+                    "platform": "Zed",
+                    "api_url": "https://api.zed.sa/store_002",
+                    "api_key": "zed_api_key_456",
+                    "competitors_file": "competitors/store_002_competitors.json"
+                }
+            ]
+        }
+    ]
+}
