@@ -1,0 +1,20 @@
+{
+    "competitor_name": "متجر المنافس 1",
+    "products": [
+        {
+            "name": "آيفون 15 برو ماكس",
+            "description": "أحدث آيفون 15 مع شريحة A17 Pro وكاميرا 48MP",
+            "category": "جوالات",
+            "specifications": {
+                "الشاشة": "6.7 بوصة",
+                "التخزين": "256 جيجابايت",
+                "اللون": "أزرق تيتانيوم",
+                "المعالج": "A17 Pro"
+            },
+            "images": [
+                "https://competitor.com/iphone15promax1.jpg",
+                "https://competitor.com/iphone15promax2.jpg"
+            ]
+        }
+    ]
+}
